@@ -36,9 +36,13 @@ sudo apt-get install build-essential
 ```
 sudo npm install -g pm2
 ```
-### Install Express 
+### Rsync files to server
 ```
-npm install -g express
+rsync -a react-connect-four/ root@IPADDRESS:/var/www/connect4
+```
+### Install Production Packages
+```
+npm install --production
 ```
 ### Install Mongodb
 import GPG key from mongodb repo
@@ -69,11 +73,11 @@ mongo
 use connectfour
 db.createCollection("hostedGames", {})
 ```
-Create a Admin User
+Create a Admin User (Optional)
 ```
 db.createUser({user: "AdminChris", pwd: "SecurePassword", roles: [ {role:"userAdminAnyDatabase", db:"admin" }]})
 ```
-Enable Authorization & Update Port to 3000
+Enable Authorization (Optional)
 ```
 nano /etc/mongod.conf
 security:
