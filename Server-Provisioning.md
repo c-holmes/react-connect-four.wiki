@@ -63,3 +63,9 @@ Check if the service has started properly & to enable automatically when sytem s
 sudo systemctl status mongod
 sudo systemctl enable mongodb
 ```
+Open Mongo Shell & Create collection
+```
+mongo
+use connectfour
+db.createCollection("hostedGames", {})
+```
