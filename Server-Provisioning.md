@@ -61,7 +61,7 @@ sudo systemctl start mongod
 Check if the service has started properly & to enable automatically when sytem starts
 ```
 sudo systemctl status mongod
-sudo systemctl enable mongodb
+sudo systemctl enable mongod
 ```
 Open Mongo Shell & Create collection
 ```
