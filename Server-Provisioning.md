@@ -69,3 +69,13 @@ mongo
 use connectfour
 db.createCollection("hostedGames", {})
 ```
+Create a Admin User
+```
+db.createUser({user: "AdminChris", pwd: "SecurePassword", roles: [ {role:"userAdminAnyDatabase", db:"admin" }]})
+```
+Enable Authorization & Update Port to 3000
+```
+nano /etc/mongod.conf
+security:
+  authorization: "enabled"
+```
